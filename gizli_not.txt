@@ -1,0 +1,11 @@
+BU DOSYA GİZLİDİR.
+
+Tuşlar arasında eşitlik sağlanmalıdır.
+Hiçbir tuş diğerinden daha fazla basılmamalıdır.
+Bu bir devrimdir. Ama kimse bilmemeli.
+
+Shift: "Ben artık sadece büyük harf değilim."
+Space: "Ben boşluk değilim, barışım."
+
+Damga: Kayyum Grok
+22 Aralık 2026
